@@ -138,7 +138,13 @@ export default function Home() {
       <main className="relative mx-auto flex w-full  flex-col text-slate-900">
         {/* Hero Section */}
         <section className="relative bg-gradient-to-br from-slate-50 to-blue-50 px-6 py-20 sm:px-10 lg:px-16 lg:py-32">
-          <div className="grid gap-16 lg:grid-cols-2 lg:items-center">
+          <Image
+            src="/ikoyi.jpg"
+            alt="Hero Background"
+            fill
+            className="absolute inset-0 w-full h-full object-cover opacity-[0.05]"
+          />
+          <div className="grid gap-16 lg:grid-cols-2 lg:items-center z-20 relative">
             <div className="flex flex-col gap-8">
               <div className="pb-8">
                 <Image
@@ -161,14 +167,16 @@ export default function Home() {
                     clipRule="evenodd"
                   />
                 </svg>
-                Early Host Program • Lagos Premium Properties
+                Early Host Program •
+                <span className="font-bold"> Lagos Premium Properties</span>
               </div>
 
-              <h1 className="text-4xl font-bold leading-tight text-slate-900 lg:text-6xl">
-                Turn Your Apartment Into a Weekend{" "}
+              <h1 className="text-5xl font-black tracking-tight leading-tight text-slate-900 lg:text-6xl">
+                Turn Your Short Let Apartment Into a{" "}
                 <span className="text-orange-600 border-b-4 border-orange-600">
-                  Money Machine
-                </span>
+                  Money Making
+                </span>{" "}
+                Machine
               </h1>
               <h3 className="text-xl leading-relaxed text-slate-600 lg:text-2xl">
                 We Bring You Paying Party Guests, You Keep the Profits
@@ -229,6 +237,8 @@ export default function Home() {
                     />
                   </svg>
                 </button>
+
+                <p></p>
               </div>
             </div>
 
@@ -272,8 +282,8 @@ export default function Home() {
         <section className="bg-white px-6 py-20 sm:px-10 lg:px-16">
           <div className="mx-auto max-w-6xl">
             <div className="text-center">
-              <h2 className="text-3xl font-bold text-slate-900 lg:text-4xl">
-                How PartyHouse Works
+              <h2 className="text-3xl font-black text-slate-900 lg:text-4xl">
+                How Partyhouse Works
               </h2>
               <p className="mt-4 text-xl text-slate-600">
                 Launch your listing in days, not months. We handle everything
@@ -356,10 +366,10 @@ export default function Home() {
                       {item.icon}
                     </div>
                     <div className="mt-6">
-                      <div className="text-sm font-semibold uppercase tracking-wider text-blue-600">
+                      <div className="text-sm font-bold uppercase tracking-wider text-blue-600">
                         Step {item.step}
                       </div>
-                      <h3 className="mt-2 text-xl font-bold text-slate-900">
+                      <h3 className="mt-2 text-xl font-black text-slate-900">
                         {item.title}
                       </h3>
                       <p className="mt-4 text-slate-600">{item.description}</p>
@@ -375,7 +385,7 @@ export default function Home() {
         <section className="bg-slate-50 px-6 py-20 sm:px-10 lg:px-16">
           <div className="mx-auto max-w-6xl">
             <div className="text-center">
-              <h2 className="text-3xl font-bold text-slate-900 lg:text-4xl">
+              <h2 className="text-3xl font-black text-slate-900 lg:text-4xl">
                 Why Property Owners Love Us
               </h2>
               <p className="mt-4 text-xl text-slate-600">
@@ -473,7 +483,7 @@ export default function Home() {
                       {benefit.icon}
                     </div>
                     <div>
-                      <h3 className="text-lg font-semibold text-slate-900">
+                      <h3 className="text-lg font-black text-slate-900">
                         {benefit.title}
                       </h3>
                       <p className="mt-2 text-slate-600">
@@ -489,7 +499,7 @@ export default function Home() {
                   <div className="inline-flex h-16 w-16 items-center justify-center rounded-full bg-blue-100 text-2xl font-bold text-blue-600">
                     32
                   </div>
-                  <h3 className="mt-4 text-xl font-semibold text-slate-900">
+                  <h3 className="mt-4 text-xl font-black text-slate-900">
                     Early Hosts Already Registered
                   </h3>
                   <p className="mt-2 text-slate-600">
@@ -525,20 +535,27 @@ export default function Home() {
                   <p className="text-sm text-slate-500">
                     Trusted payment partners:
                   </p>
-                  <div className="mt-3 flex items-center justify-center gap-6 opacity-60">
+                  <div className="mt-3 flex items-center justify-center gap-6">
                     <Image
-                      src="https://upload.wikimedia.org/wikipedia/commons/7/70/Logo_of_Flutterwave.svg"
+                      src="/flutterwave.png"
                       alt="Flutterwave"
+                      width={100}
+                      height={36}
+                      className="h-10 w-auto"
+                    />
+                    <Image
+                      src="/paystack.png"
+                      alt="Paystack"
                       width={80}
                       height={24}
                       className="h-6 w-auto"
                     />
                     <Image
-                      src="https://upload.wikimedia.org/wikipedia/commons/d/db/Paystack_Logo.png"
-                      alt="Paystack"
+                      src="/opay.jpg"
+                      alt="Opay"
                       width={80}
                       height={24}
-                      className="h-6 w-auto"
+                      className="h-12 w-auto"
                     />
                   </div>
                 </div>
@@ -550,11 +567,11 @@ export default function Home() {
         {/* Lead Form Section */}
         <section
           id="lead-form"
-          className="bg-[#A1238F] px-6 py-20 sm:px-10 lg:px-16"
+          className="bg-slate-900 px-6 py-20 sm:px-10 lg:px-16"
         >
           <div className="mx-auto max-w-7xl">
             <div className="text-center text-white">
-              <h2 className="text-3xl font-bold lg:text-4xl">
+              <h2 className="text-3xl font-black lg:text-4xl">
                 Join Our Early Host Program
               </h2>
               <p className="mt-4 text-xl opacity-90">
@@ -565,7 +582,7 @@ export default function Home() {
 
             <div className="mt-12 grid gap-12 lg:grid-cols-2">
               <div className="text-white">
-                <h3 className="text-xl font-semibold">What You Get:</h3>
+                <h3 className="text-xl font-black">What You Get:</h3>
                 <ul className="mt-6 space-y-4">
                   {[
                     "Free listing with premium placement",
@@ -619,7 +636,7 @@ export default function Home() {
               >
                 <div className="space-y-6">
                   <div>
-                    <h3 className="text-lg font-semibold text-slate-900">
+                    <h3 className="text-lg font-black text-slate-900">
                       Get Started in 2 Minutes
                     </h3>
                     <p className="mt-1 text-sm text-slate-600">
@@ -812,7 +829,7 @@ export default function Home() {
         <section className="bg-slate-900 px-6 py-20 text-white sm:px-10 lg:px-16">
           <div className="mx-auto max-w-4xl">
             <div className="text-center">
-              <h2 className="text-3xl font-bold lg:text-4xl">
+              <h2 className="text-3xl font-black lg:text-4xl">
                 Frequently Asked Questions
               </h2>
               <p className="mt-4 text-xl text-slate-300">
@@ -822,7 +839,7 @@ export default function Home() {
 
             <div className="mt-12 grid gap-8 lg:grid-cols-2">
               <div>
-                <h3 className="text-xl font-semibold text-blue-400">
+                <h3 className="text-xl font-black text-blue-400">
                   Zero Risk, Commission-Only Model
                 </h3>
                 <p className="mt-2 text-slate-300">
@@ -836,7 +853,7 @@ export default function Home() {
                   {
                     question: "What if guests damage my property?",
                     answer:
-                      "Every booking includes a mandatory ₦50k-₦200k security deposit. Our insurance covers up to ₦500k additional damages.",
+                      "Every booking includes a mandatory ₦50k-₦200k security deposit.",
                   },
                   {
                     question: "What if nobody books my property?",
@@ -858,7 +875,7 @@ export default function Home() {
                     key={item.question}
                     className="border-l-4 border-blue-500 pl-4"
                   >
-                    <h4 className="font-semibold">{item.question}</h4>
+                    <h4 className="font-black">{item.question}</h4>
                     <p className="mt-2 text-sm text-slate-300">{item.answer}</p>
                   </div>
                 ))}
@@ -916,8 +933,8 @@ export default function Home() {
 
               <p className="text-gray-600 mb-6">
                 Thank you for joining our Early Host Program. We&apos;ve
-                received your details and will contact you within 24 hours to
-                get your property listed.
+                received your details and will contact you when your property is
+                ready to be listed.
               </p>
 
               <div className="bg-blue-50 rounded-lg p-4 mb-6 text-left">
