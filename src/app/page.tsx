@@ -154,7 +154,7 @@ export default function Home() {
                   height={240}
                 />
               </div>
-              <div className="inline-flex items-center gap-2 self-start rounded-full bg-blue-100 px-4 py-2 text-sm font-medium text-blue-800">
+              <div className="inline-flex items-center gap-2 self-start rounded-full bg-blue-100 px-4 py-2 md:text-sm text-xs font-medium text-blue-800">
                 <svg
                   className="h-4 w-4"
                   fill="currentColor"
@@ -167,7 +167,7 @@ export default function Home() {
                     clipRule="evenodd"
                   />
                 </svg>
-                Early Host Program •
+                Early Host Program
                 <span className="font-bold"> Lagos Premium Properties</span>
               </div>
 
@@ -220,7 +220,7 @@ export default function Home() {
                       block: "start",
                     });
                   }}
-                  className="group inline-flex items-center justify-center gap-2 rounded-lg bg-orange-600 px-8 py-4 text-lg font-semibold text-white transition-all hover:bg-blue-700 hover:shadow-lg"
+                  className="group inline-flex items-center justify-center gap-2 rounded-lg bg-orange-600 md:px-8 px-4 py-4 text-lg font-semibold text-white transition-all hover:bg-blue-700 hover:shadow-lg"
                 >
                   List Your Property Today (Free)
                   <svg
@@ -541,21 +541,21 @@ export default function Home() {
                       alt="Flutterwave"
                       width={100}
                       height={36}
-                      className="h-10 w-auto"
+                      className="md:h-10 h-6 w-auto"
                     />
                     <Image
                       src="/paystack.png"
                       alt="Paystack"
                       width={80}
                       height={24}
-                      className="h-6 w-auto"
+                      className="md:h-6 h-4 w-auto"
                     />
                     <Image
                       src="/opay.jpg"
                       alt="Opay"
                       width={80}
                       height={24}
-                      className="h-12 w-auto"
+                      className="md:h-12 h-8 w-auto"
                     />
                   </div>
                 </div>
